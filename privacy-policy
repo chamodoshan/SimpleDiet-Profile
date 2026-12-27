@@ -1,0 +1,53 @@
+SimpleDiet Profile Privacy Policy
+
+Last updated 27 December 2026
+
+This policy covers the app SimpleDiet Profile, called "SimpleDiet" below and on your device.
+
+Summary
+
+SimpleDiet has no server and no analytics. Your data stays on your device and, if you turn on iCloud Sync, in your own private iCloud. The developer can't see it.
+
+What is stored
+
+Products you add (names, brands, barcodes, nutrients, ingredients), what and how much you ate, which skin products you use and how often, your goals and your settings. If you sign in with Apple, your Apple user ID and the name and email Apple shares are stored in this device's Keychain.
+
+Where it is stored
+
+On your device. With iCloud Sync on, Apple stores a copy in your private CloudKit database, protected by your Apple Account. Only you can read it. Apple's privacy policy applies to iCloud.
+
+What leaves your device
+
+When you search or scan a barcode, only the search words or the barcode number are sent to Open Food Facts or Open Beauty Facts to find the product. No account, name or health data is sent. Photos of labels are read on your device, with Apple's Vision framework and, where available, Apple Intelligence's on-device model; they are not uploaded or saved. Products you only look at in Quick Check are not saved.
+
+Camera and photos
+
+The camera is used only to scan barcodes and photograph labels. Photos you choose are read once and not kept.
+
+Notifications
+
+Notifications are made on your device from your own data. No notification server is used.
+
+Widgets
+
+If you add a SimpleDiet widget, the app saves a short summary for it in storage on your device that only SimpleDiet and its widget can open: today's calories, items logged, how close you are to the sodium, sugars and saturated fat limits, your most-eaten products this week, products to log again, and how many skin products you use. The widget shows this on your Home Screen, Lock Screen or StandBy, where anyone who can see your device can read it; remove the widget if you don't want that. Portions logged from the widget are added to your data the next time SimpleDiet opens. Nothing from the widget leaves your device.
+
+Siri and Shortcuts
+
+Siri actions are off until you turn on Account > Siri & Shortcuts. While they are off, SimpleDiet's actions still appear in Siri and the Shortcuts app, but they do nothing and share no data, and product names are not offered to Siri. When they are on, Siri, Shortcuts and Apple Intelligence can ask SimpleDiet to log a product, tell you today's summary, check a nutrient or start a Quick Check. SimpleDiet answers from your data on your device; the answer, which can include product names and amounts, is passed to Siri, which may show it or say it aloud, including on a locked device or through connected headphones or a car. Apple handles your requests to Siri under Apple's privacy policy. SimpleDiet does not send them to any server of its own.
+
+Tracking and advertising
+
+SimpleDiet does not track you, show ads, or share or sell data.
+
+Your choices
+
+Change or delete any entry in History. Export everything from Account > Export My Data. Delete everything from Account > Delete All Data or Delete Account. Turn iCloud Sync and Siri & Shortcuts off at any time, and remove widgets from your Home Screen or Lock Screen.
+
+Children
+
+SimpleDiet is not directed at children under 13.
+
+Changes and contact
+
+If this policy changes, the new version will be in the app and on the App Store page. Questions: chamodoshan74@gmail.com.
